@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: #ffffff;
+}
+
+/* Main Section */
+.web-course {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Title */
+.web-course h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.web-course p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Course Cards Container */
+.course-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+/* Individual Card */
+.link-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    width: 230px;
+    padding: 25px 20px;
+    border-radius: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.link-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Card Text */
+.link-card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.link-card p {
+    font-size: 0.95rem;
+    opacity: 0.85;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.link-card button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #ffeb3b;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Button Hover */
+.link-card button:hover {
+    background: #ffd600;
+    transform: scale(1.05);
+}
+
+/* Certificate Section */
+.certificate-section {
+    margin-top: 50px;
+}
+
+/* Certificate Button */
+#certificateBtn {
+    padding: 14px 30px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    border: none;
+    background: #00e676;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Certificate Hover */
+#certificateBtn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .course-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .link-card {
+        width: 90%;
+        max-width: 300px;
+    }
+}

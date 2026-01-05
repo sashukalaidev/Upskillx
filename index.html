@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpSkillX - Online Learning Platform</title>
+    <link rel="stylesheet" href="card.css">
+
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#6E72FC,#ad91ff,#ffb5e8);
+            color:white;
+        }
+
+        /* Navbar */
+        nav{
+            width:100%;
+            padding:20px 80px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:30px;
+        }
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-weight:500;
+        }
+        nav .btn{
+            background:white;
+            color:#6E72FC;
+            padding:8px 20px;
+            border-radius:20px;
+            text-decoration:none;
+            font-weight:600;
+        }
+
+        /* Hero */
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:80px;
+        }
+        .hero-text{
+            max-width:45%;
+        }
+        .hero-text h1{
+            font-size:45px;
+            line-height:1.2;
+            margin-bottom:15px;
+        }
+        .hero-text p{
+            margin-bottom:25px;
+            font-size:17px;
+        }
+        .hero-text .cta{
+            background:#ffb72f;
+            padding:12px 25px;
+            border-radius:25px;
+            color:white;
+            font-weight:600;
+            text-decoration:none;
+        }
+        .hero-img img{
+            width:420px;
+        }
+
+        /* Cards */
+        .cards{
+            margin-top:40px;
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            padding-bottom:60px;
+        }
+        .card{
+            background:white;
+            color:black;
+            width:300px;
+            padding:25px;
+            border-radius:20px;
+            box-shadow:0 8px 20px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+        .card:hover{
+            transform:translateY(-10px);
+        }
+        .card h3{
+            margin-bottom:10px;
+        }
+        .card p{
+            font-size:14px;
+        }
+
+        .card {
+            text-decoration: none !important;
+            color: black;
+        }
+
+        .card h3, 
+        .card p {
+            text-decoration: none !important;
+        }
+    </style>
+  
+
+  
+</head>
+    
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>UpSkillX</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <a href="#" class="btn">Log In</a>
+         <a href="#" class="btn">Sign Up</a>
+    </nav>
+
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Online learning platform</h1>
+            <p>Build skills with courses, quizzes, AI support, certificates and more from world-class instructors.</p>
+            <a class="cta" href="courses.html">Explore Courses</a>
+        </div>
+
+    
+<div class="hero-img">
+            <img src="https://cdn-icons-png.flaticon.com/512/906/906343.png">
+</div>
+    </section>
+
+        
+
+   
+
+    <!-- Cards -->
+<div class="cards">
+
+    <a href="motivation.html" class="card">
+        <h3>EduMotiv</h3>
+        <p>Get motivational messages that boost your learning mindset and keep you moving forward.</p>
+    </a>
+
+    <a href="quizzes.html" class="card">
+        <h3>Interactive Quizzes</h3>
+        <p>Practice with instant feedback quizzes to strengthen your skills and track your progress.</p>
+    </a>
+
+    <a href="Features.html" class="card">
+        <h3>Features</h3>
+        <p>Our AI chatbot solves your doubts instantly — faster and smarter than traditional platforms.</p>
+    </a>
+
+</div>
+
+</body>
+</html>

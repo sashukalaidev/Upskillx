@@ -1,0 +1,39 @@
+
+
+body {
+    background: linear-gradient(135deg, #edb130, #d827cd);
+    font-family: Arial, sans-serif;
+    
+}
+
+.super-card {
+    width: 92%;
+    margin: 25px auto;
+    padding: 22px;
+    border-radius: 18px;
+   
+/* background: linear-gradient(135deg, #f6d365, #9f85fd); */
+    /* IMPORTANT FIX */
+    height: auto;              /* fixed height remove */
+    min-height: 140px;         /* minimum same look */
+    box-sizing: border-box;
+
+    background: linear-gradient(135deg, #d0e786, #61eb0b);
+    color: #222222;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.super-card h2 {
+    margin-top: 0;
+    color: rgb(188, 12, 141);
+}
+
+.super-card p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.color {
+    color: #bc0554eb;
+}
